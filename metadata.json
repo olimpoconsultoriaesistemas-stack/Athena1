@@ -1,0 +1,5 @@
+{
+  "name": "Athena Recupera - Sistema de Recuperação Tributária",
+  "description": "Dashboard de análise e recuperação de impostos pagos indevidamente (ICMS, PIS, COFINS).",
+  "requestFramePermissions": []
+}
